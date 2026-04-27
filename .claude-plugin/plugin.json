@@ -1,0 +1,12 @@
+{
+  "name": "programmatic-doc-generation",
+  "version": "1.0.0",
+  "description": "Build programmatic document generation pipelines — Typst templates for local batch rendering, plus integration scaffolding for n8n and cloud rendering services (Carbone, PDFMonkey, APITemplate, DocRaptor, Docmosis, Adobe Doc Gen).",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/programmatic-doc-generation-plugin",
+  "license": "MIT",
+  "keywords": ["typst", "document-generation", "pdf", "n8n", "automation", "templating", "invoicing"]
+}
