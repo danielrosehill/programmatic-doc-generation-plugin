@@ -1,6 +1,6 @@
 {
   "name": "programmatic-doc-generation",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Build programmatic document generation pipelines — Typst templates for local batch rendering, plus integration scaffolding for n8n and cloud rendering services (Carbone, PDFMonkey, APITemplate, DocRaptor, Docmosis, Adobe Doc Gen).",
   "author": {
     "name": "Daniel Rosehill",

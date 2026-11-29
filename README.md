@@ -55,6 +55,10 @@ claude plugins install programmatic-doc-generation@danielrosehill
 
 After installation, run `/doc-gen-onboard` to pick a default rendering engine.
 
+## Complementary plugins
+
+- [`typst-document-generator`](https://github.com/danielrosehill/typst-document-generator-plugin): Typst PDFs: docs, briefings, screenplays + your own private formats
+
 ## License
 
 MIT.
